@@ -8,7 +8,7 @@ An interactive Tableau dashboard developed to analyze student wellbeing by exami
 
 # Dashboard Preview
 
-> *<img width="1517" height="899" alt="Image" src="https://github.com/user-attachments/assets/622f24a4-d856-4a56-a562-5a209d229821" />*
+> *<img width="1404" height="902" alt="Image" src="https://github.com/user-attachments/assets/bc92e36e-da1d-43cf-9bb5-0f1c66edffed" />*
 
 ---
 
@@ -225,7 +225,7 @@ Publishing to Tableau Cloud supports collaboration while ensuring users always a
 
 ## Student Count Analysis
 
-> *<img width="1517" height="899" alt="Image" src="https://github.com/user-attachments/assets/622f24a4-d856-4a56-a562-5a209d229821" />*
+> *<img width="1404" height="902" alt="Image" src="https://github.com/user-attachments/assets/bc92e36e-da1d-43cf-9bb5-0f1c66edffed" />*
 
 The **Student Count Analysis** dashboard provides a consolidated view of student distribution across multiple wellbeing indicators.
 
